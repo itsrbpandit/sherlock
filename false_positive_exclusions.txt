@@ -4,19 +4,23 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Audiojungle
 Championat
 Chatujme.cz
 Codolio
 DeviantArt
 Discord.bio
+F3.cool
 GaiaOnline
 GeeksforGeeks
+GitHub
 Hashnode
 Hubski
 Instapaper
-Itch.io
+Kongregate
 Linktree
 Memrise
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -45,4 +49,3 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
-xHamster
